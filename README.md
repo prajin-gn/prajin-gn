@@ -16,8 +16,7 @@
 <p align="center">
   <a href="https://github.com/prajin-gn">GitHub</a>
   <span> · </span>
-  <a href="www.linkedin.com/in/prajin-gn
-">LinkedIn</a>
+  <a href="https://linkedin.com/in/prajin-gn">LinkedIn</a>
 </p>
 
 ---
